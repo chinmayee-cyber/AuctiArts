@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "770522687256",
+    "project_id": "auctiartss-5f480",
+    "storage_bucket": "auctiartss-5f480.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:770522687256:android:d96f47b667890b3501206d",
+        "android_client_info": {
+          "package_name": "com.example.auctiarts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDdi7IFkDHGnZq9FjMu0Hhb8QCpLgOY-Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

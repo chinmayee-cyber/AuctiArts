@@ -1,0 +1,52 @@
+//allprojects {
+//    repositories {
+//        google()
+//        mavenCentral()
+//    }
+//}
+//
+//rootProject.buildDir = "../build"
+//subprojects {
+//    project.buildDir = "${rootProject.buildDir}/${project.name}"
+//}
+//subprojects {
+//    project.evaluationDependsOn(":app")
+//}
+//
+//tasks.register("clean", Delete) {
+//    delete rootProject.buildDir
+//}
+
+
+allprojects {
+    repositories {
+        google()  // Required for Firebase and Google services
+        mavenCentral()
+    }
+}
+
+buildscript {
+    repositories {
+        google()  // Required to resolve Google services dependencies
+        mavenCentral()
+    }
+    dependencies {
+        // Add the classpath for the Google services plugin
+        classpath 'com.google.gms:google-services:4.4.2'
+
+        //made change here for excel
+        classpath 'com.android.tools.build:gradle:8.2.2'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:1.8.22"
+    }
+}
+
+rootProject.buildDir = "../build"
+
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+    project.evaluationDependsOn(":app")
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
